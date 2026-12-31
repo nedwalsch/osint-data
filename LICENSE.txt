@@ -1,0 +1,11 @@
+The tables in this repository use two licenses. The folder tells you which one applies.
+
+cc-by/  CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+cc0/  CC0 1.0
+  https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Numbers in tor-metrics-2026.csv come from Tor Metrics, https://metrics.torproject.org/
+
+Credit: Max Intel, https://maxintel.org
