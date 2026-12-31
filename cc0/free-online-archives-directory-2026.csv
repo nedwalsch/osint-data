@@ -1,0 +1,367 @@
+section,name,url,description,access,max_intel_search_from,max_intel_pairs_with
+Whole-web and multi-format archives,Internet Archive,https://archive.org,"Books, films, TV news, audio, software, images and web pages. The largest general archive online",Open (free account to borrow books),documents.html news.html,
+Whole-web and multi-format archives,Wayback Machine,https://web.archive.org,Snapshots of websites going back to 1996. You can also save a page yourself,Open,wayback-recon.html documents.html,
+Whole-web and multi-format archives,Archive-It,https://archive-it.org,"Themed web collections built by hundreds of libraries, universities and governments",Open,news.html,wayback-recon.html
+Whole-web and multi-format archives,Common Crawl,https://commoncrawl.org,"Raw web-crawl data in bulk, for programmers and researchers",Open,find-backlinks-guide-2026.html,
+Whole-web and multi-format archives,Arquivo.pt,https://arquivo.pt,Portuguese web archive with full-text and image search across pages back to the 1990s,Open,,wayback-recon.html archive-helper.html
+Whole-web and multi-format archives,End of Term Web Archive,https://eotarchive.org,US federal government websites captured at each change of presidential administration,Open,,wayback-recon.html archive-helper.html
+Whole-web and multi-format archives,Library of Congress Web Archives,https://www.loc.gov/web-archives/,"US elections, government, events and culture websites",Open,wayback-recon.html wayback-osint-guide-2026.html,
+Whole-web and multi-format archives,Australian Web Archive,https://webarchive.nla.gov.au,"Australian websites back to 1996, from the National Library of Australia",Open,,wayback-recon.html archive-helper.html
+Whole-web and multi-format archives,Ghostarchive,https://ghostarchive.org,"On-demand snapshots of web pages, including some video",Open,wayback-recon.html wayback-osint-guide-2026.html,
+Whole-web and multi-format archives,Archive Team,https://wiki.archiveteam.org,Volunteers who rescue websites before they shut down. Their copies go to the Internet Archive,Open,wayback-osint-guide-2026.html,wayback-recon.html
+Whole-web and multi-format archives,archive.today,https://archive.ph,"On-demand page snapshots. In January 2026 it ran code in visitors' browsers to attack a blog, and English Wikipedia stopped linking to it Wikimedia Meta (read Nov. 27, 2026). Use with caution",Open,wayback-recon.html news.html,
+Whole-web and multi-format archives,UK Web Archive,https://www.webarchive.org.uk,UK websites. Offline since the 2023 British Library cyberattack; the site still says it's unavailable,Offline,wayback-osint-guide-2026.html,
+Whole-web and multi-format archives,oldweb.today,https://oldweb.today,Browse archived pages in emulated old browsers like Netscape,Open,,wayback-recon.html archive-helper.html
+"Books, manuscripts and texts",Project Gutenberg,https://www.gutenberg.org,"Public-domain ebooks, mostly classics, as EPUB, Kindle and plain text",Open,,documents.html
+"Books, manuscripts and texts",Standard Ebooks,https://standardebooks.org,"Carefully proofread, well-formatted editions of public-domain books",Open,,documents.html
+"Books, manuscripts and texts",HathiTrust,https://www.hathitrust.org,Millions of books scanned from research libraries. Public-domain titles are full view; the rest are search-only,Mixed,documents.html,
+"Books, manuscripts and texts",Google Books,https://books.google.com,Full view for public-domain books and many old magazines (filter results to “Full view”),Mixed,,documents.html
+"Books, manuscripts and texts",Open Library,https://openlibrary.org,Catalog of millions of books. Public-domain books are free to read; some others can be borrowed,Free account,documents.html,
+"Books, manuscripts and texts",Wikisource,https://wikisource.org,Transcribed public-domain texts in dozens of languages,Open,,documents.html
+"Books, manuscripts and texts",The Online Books Page,https://onlinebooks.library.upenn.edu,"University of Pennsylvania's index of free books online, wherever they're hosted",Open,,documents.html
+"Books, manuscripts and texts",Library of Congress Digital Collections,https://www.loc.gov/collections/,"Books, manuscripts, letters, photos and recordings. Now also hosts the former World Digital Library",Open,documents.html news.html,
+"Books, manuscripts and texts",Digital Public Library of America,https://dp.la,"One search across thousands of US libraries, archives and museums",Open,documents.html vital.html,
+"Books, manuscripts and texts",Europeana,https://www.europeana.eu,One search across thousands of European cultural institutions,Open,documents.html,
+"Books, manuscripts and texts",Gallica,https://gallica.bnf.fr,"French National Library: books, manuscripts, newspapers, maps, prints",Open,,documents.html
+"Books, manuscripts and texts",Deutsche Digitale Bibliothek,https://www.deutsche-digitale-bibliothek.de,"German libraries, archives and museums in one search",Open,news.html,documents.html
+"Books, manuscripts and texts",Delpher,https://www.delpher.nl,"Dutch books, newspapers and magazines",Open,news.html,documents.html
+"Books, manuscripts and texts",Polona,https://polona.pl,"Polish National Library's books, manuscripts, maps and prints",Open,,documents.html
+"Books, manuscripts and texts",Biblioteca Digital Hispánica,https://bdh.bne.es,"Spanish National Library's digitized books, manuscripts and music",Open,,documents.html
+"Books, manuscripts and texts",Canadiana,https://www.canadiana.ca,"Over 69 million pages of Canadian books, newspapers and government documents, free since 2019 CRKN (read Nov. 27, 2026)",Open,,documents.html
+"Books, manuscripts and texts",NDL Digital Collections,https://dl.ndl.go.jp,"Japan's National Diet Library: books, magazines and rare materials",Mixed (some need registration),,documents.html
+"Books, manuscripts and texts",Chinese Text Project,https://ctext.org,Pre-modern Chinese texts with search and translations,Open,,documents.html
+"Books, manuscripts and texts",Text Creation Partnership,https://textcreationpartnership.org,"Full transcriptions of early English printed books (EEBO-TCP), 1470s–1700",Open,,documents.html
+"Books, manuscripts and texts",Perseus Digital Library,https://www.perseus.tufts.edu,Greek and Latin classics with English translations,Open,,documents.html
+"Books, manuscripts and texts",Internet Sacred Text Archive,https://sacred-texts.com,"Religious, mythological and folklore texts from around the world",Open,,documents.html
+"Books, manuscripts and texts",Marxists Internet Archive,https://www.marxists.org,"Political, economic and philosophical writing across the left",Open,,documents.html
+"Books, manuscripts and texts",Wellcome Collection,https://wellcomecollection.org/collections,"History of medicine: books, manuscripts and images",Open,,documents.html
+"Books, manuscripts and texts",Digital Bodleian,https://digital.bodleian.ox.ac.uk,Oxford's manuscripts and rare books,Open,,documents.html
+"Books, manuscripts and texts",e-codices,https://www.e-codices.unifr.ch,Medieval manuscripts from Swiss libraries,Open,,documents.html
+"Books, manuscripts and texts",DigiVatLib,https://digi.vatlib.it,Vatican Library manuscripts,Open,,documents.html
+"Books, manuscripts and texts",Faded Page,https://www.fadedpage.com,Ebooks that are public domain in Canada (check your own country's rules),Open,,documents.html
+"Books, manuscripts and texts",Digital Comic Museum,https://digitalcomicmuseum.com,Public-domain Golden Age comic books,Free account,,documents.html
+"Books, manuscripts and texts",Comic Book Plus,https://comicbookplus.com,"Public-domain comics, pulps and magazines",Open,,documents.html
+"Books, manuscripts and texts",MDZ Digital Collections,https://www.digitale-sammlungen.de,Bavarian State Library's scanned books and manuscripts,Open,,documents.html
+"Books, manuscripts and texts",Cambridge Digital Library,https://cudl.lib.cam.ac.uk,Cambridge University manuscripts and rare books,Open,,documents.html
+"Books, manuscripts and texts",National Library of Scotland Digital Gallery,https://digital.nls.uk,"Scottish books, manuscripts, broadsides and photos",Open,,documents.html
+"Books, manuscripts and texts",Smithsonian Libraries Digital Library,https://library.si.edu/digital-library,"Rare books, trade catalogs and science history",Open,,documents.html
+"Books, manuscripts and texts",Folger Digital Collections,https://digitalcollections.folger.edu,"Shakespeare-era books, manuscripts and images",Open,,documents.html
+"Books, manuscripts and texts",Huntington Digital Library,https://hdl.huntington.org,"Rare books, manuscripts, photos and maps",Open,,documents.html
+"Books, manuscripts and texts",Project Gutenberg Australia,https://gutenberg.net.au,Ebooks that are public domain in Australia (check your own country's rules),Open,,documents.html
+Newspapers and magazines,Elephind,https://elephind.com,One search across many free digitized newspaper collections,Open,news.html,obituary-search.html
+Newspapers and magazines,Chronicling America,https://www.loc.gov/collections/chronicling-america/,"Library of Congress: millions of US newspaper pages from nearly every state, through 1963",Open,news.html vital.html,
+Newspapers and magazines,Fultonhistory.com,https://fultonhistory.com,A huge one-person archive of mostly New York State newspapers. Clunky but deep,Open,news.html,obituary-search.html
+Newspapers and magazines,NYS Historic Newspapers,https://nyshistoricnewspapers.org,New York newspapers by county,Open,news.html,obituary-search.html
+Newspapers and magazines,California Digital Newspaper Collection,https://cdnc.ucr.edu,California newspapers from 1846 on,Open,news.html,obituary-search.html
+Newspapers and magazines,Virginia Chronicle,https://virginiachronicle.com,Millions of pages of Virginia newspapers,Open,news.html,obituary-search.html
+Newspapers and magazines,Colorado Historic Newspapers,https://www.coloradohistoricnewspapers.org,Colorado newspapers,Open,news.html,obituary-search.html
+Newspapers and magazines,Portal to Texas History,https://texashistory.unt.edu,"Texas newspapers, photos, maps and documents",Open,news.html,obituary-search.html
+Newspapers and magazines,Illinois Digital Newspaper Collections,https://idnc.library.illinois.edu,"Illinois newspapers, including student papers",Open,news.html,obituary-search.html
+Newspapers and magazines,Hoosier State Chronicles,https://newspapers.library.in.gov,Indiana newspapers,Open,news.html,obituary-search.html
+Newspapers and magazines,Utah Digital Newspapers,https://newspapers.lib.utah.edu,Utah newspapers,Open,news.html,obituary-search.html
+Newspapers and magazines,Washington Digital Newspapers,https://washingtondigitalnewspapers.org,Washington State newspapers,Open,news.html,obituary-search.html
+Newspapers and magazines,Georgia Historic Newspapers,https://gahistoricnewspapers.galileo.usg.edu,Georgia newspapers,Open,news.html,obituary-search.html
+Newspapers and magazines,Historic Oregon Newspapers,https://oregonnews.uoregon.edu,Oregon newspapers,Open,news.html,obituary-search.html
+Newspapers and magazines,Google News Archive,https://news.google.com/newspapers,"Scans of hundreds of newspapers. You can browse by title and date, but keyword search no longer works",Open,news.html,
+Newspapers and magazines,Trove,https://trove.nla.gov.au,"Australian newspapers from 1803, plus books, photos and maps",Open,news.html person.html,
+Newspapers and magazines,Papers Past,https://paperspast.natlib.govt.nz,"New Zealand newspapers, magazines, letters and parliamentary papers",Open,news.html,obituary-search.html
+Newspapers and magazines,Welsh Newspapers,https://newspapers.library.wales,"National Library of Wales: over 15 million articles, mostly up to 1919",Open,news.html,obituary-search.html
+Newspapers and magazines,ANNO,https://anno.onb.ac.at,"Austrian newspapers and magazines, 1500s to 1940s",Open,news.html,obituary-search.html
+Newspapers and magazines,Deutsches Zeitungsportal,https://www.deutsche-digitale-bibliothek.de/newspaper,"German newspapers, 1671 to 1950",Open,news.html,obituary-search.html
+Newspapers and magazines,e-newspaperarchives.ch,https://www.e-newspaperarchives.ch,Swiss newspapers,Open,news.html,obituary-search.html
+Newspapers and magazines,Hemeroteca Digital,https://hemerotecadigital.bne.es,Spanish National Library's historical press,Open,news.html,obituary-search.html
+Newspapers and magazines,Digi,https://digi.kansalliskirjasto.fi,National Library of Finland's newspapers and magazines. Recent issues are restricted,Mixed,news.html,obituary-search.html
+Newspapers and magazines,Svenska dagstidningar,https://tidningar.kb.se,Swedish newspapers. Only older issues can be read online from outside the library,Mixed,news.html,obituary-search.html
+Newspapers and magazines,DIGAR Estonian Articles,https://dea.digar.ee,Estonian newspapers and magazines,Open,news.html,obituary-search.html
+Newspapers and magazines,Periodika.lv,https://periodika.lv,Latvian newspapers and magazines,Open,news.html,obituary-search.html
+Newspapers and magazines,Biblioteca Virtual de Prensa Histórica,https://prensahistorica.mcu.es,Spanish regional historical newspapers,Open,,news.html obituary-search.html
+Newspapers and magazines,Hemeroteca Nacional Digital de México,https://hndm.iib.unam.mx,Mexican newspapers and magazines,Open,news.html,obituary-search.html
+Newspapers and magazines,BAnQ numérique,https://numerique.banq.qc.ca,"Quebec newspapers, magazines and archives",Open,news.html,obituary-search.html
+Newspapers and magazines,Digital Library of the Caribbean,https://dloc.com,"Caribbean newspapers, books and documents",Open,news.html,obituary-search.html
+Newspapers and magazines,NewspaperSG,https://eresources.nlb.gov.sg/newspapers,Singapore and Malaya newspapers from 1831. Recent issues are library-only,Mixed,news.html,obituary-search.html
+Newspapers and magazines,World Radio History,https://www.worldradiohistory.com,"Free runs of radio, TV, electronics and music-trade magazines",Open,,news.html obituary-search.html
+Newspapers and magazines,Modernist Journals Project,https://modjourn.org,Literary and art magazines from about 1890 to 1922,Open,,news.html obituary-search.html
+Newspapers and magazines,Pulp Magazine Archive,https://archive.org/details/pulpmagazinearchive,Internet Archive's scans of pulp fiction magazines,Open,,news.html obituary-search.html
+Newspapers and magazines,The Spectator Archive,https://archive.spectator.co.uk,"Back issues of the British weekly magazine, from 1828",Open,,news.html obituary-search.html
+Academic papers and research,arXiv,https://arxiv.org,"Preprints in physics, maths, computer science, statistics, economics and more",Open,documents.html photo-location-finder.html,
+Academic papers and research,bioRxiv,https://www.biorxiv.org https://www.medrxiv.org,Biology and medical preprints,Open,documents.html,
+Academic papers and research,SSRN,https://www.ssrn.com,"Working papers in law, economics, business and social science",Open,documents.html news.html,
+Academic papers and research,PubMed Central,https://pmc.ncbi.nlm.nih.gov,Free full-text biomedical and life-science articles,Open,,documents.html
+Academic papers and research,Europe PMC,https://europepmc.org,"Life-science literature, including PubMed Central and European funders' papers",Open,,documents.html
+Academic papers and research,CORE,https://core.ac.uk,Open-access papers gathered from repositories and journals worldwide,Open,documents.html engines.html,
+Academic papers and research,BASE,https://www.base-search.net,Search engine across thousands of academic repositories,Open,documents.html engines.html,
+Academic papers and research,DOAJ,https://doaj.org,Directory of open-access journals and their articles,Open,documents.html,
+Academic papers and research,Directory of Open Access Books,https://www.doabooks.org,Free academic books from university and scholarly presses,Open,,documents.html
+Academic papers and research,OAPEN Library,https://library.oapen.org,"Open-access academic books, mostly humanities and social science",Open,,documents.html
+Academic papers and research,Internet Archive Scholar,https://scholar.archive.org,"Preserved research papers, including from journals that no longer exist",Open,documents.html,
+Academic papers and research,Google Scholar,https://scholar.google.com,"Search across nearly all academic literature, with links to free versions",Open,documents.html news.html,
+Academic papers and research,Semantic Scholar,https://www.semanticscholar.org,AI-assisted paper search with free PDFs where available,Open,documents.html engines.html,
+Academic papers and research,OpenAlex,https://openalex.org,"Free, open index of hundreds of millions of research works, with an API",Open,,documents.html
+Academic papers and research,Unpaywall,https://unpaywall.org,Browser extension that finds legal free copies of paywalled papers,Open,documents.html,
+Academic papers and research,JSTOR open and free content,https://about.jstor.org/oa-and-free/,"Early Journal Content (articles over 95 years old in the US), open-access books and journals",Mixed,,documents.html
+Academic papers and research,Project MUSE,https://muse.jhu.edu,Humanities and social science journals and books. Filter to open access,Mixed,,documents.html
+Academic papers and research,Zenodo,https://zenodo.org,"CERN-run repository for papers, datasets and software",Open,documents.html photo-location-finder.html,
+Academic papers and research,OSF Preprints,https://osf.io/preprints,"Preprints across psychology, social science and other fields",Open,,documents.html
+Academic papers and research,HAL,https://hal.science,French national open archive of research papers and theses,Open,,documents.html
+Academic papers and research,SciELO,https://scielo.org,"Open-access journals from Latin America, Spain, Portugal and South Africa",Open,,documents.html
+Academic papers and research,J-STAGE,https://www.jstage.jst.go.jp,"Japanese academic journals, mostly free",Open,,documents.html
+Academic papers and research,PhilPapers,https://philpapers.org,"Philosophy papers and books, many with free copies",Open,,documents.html
+Academic papers and research,IDEAS/RePEc,https://ideas.repec.org,"Economics papers, many free to download",Open,,documents.html
+Academic papers and research,ERIC,https://eric.ed.gov,US Department of Education's library of education research,Open,,documents.html
+Academic papers and research,NASA ADS,https://ui.adsabs.harvard.edu,Astronomy and physics literature back to the 1800s,Open,,documents.html
+Academic papers and research,OATD,https://oatd.org,Open-access theses and dissertations from universities worldwide,Open,,documents.html
+Academic papers and research,eScholarship,https://escholarship.org,University of California's open-access papers and journals,Open,,documents.html
+Academic papers and research,ChemRxiv,https://chemrxiv.org,Chemistry preprints,Open,,documents.html
+Academic papers and research,Persée,https://www.persee.fr,Back runs of French-language scholarly journals,Open,,documents.html
+Academic papers and research,Érudit,https://www.erudit.org,"Canadian scholarly journals, mostly in French",Mixed,,documents.html
+Academic papers and research,Redalyc,https://www.redalyc.org,"Open-access journals from Latin America, Spain and Portugal",Open,,documents.html
+Academic papers and research,African Journals Online,https://www.ajol.info,"Journals published in Africa, many open access",Mixed,,documents.html
+"Government, legal and declassified records",US National Archives Catalog,https://catalog.archives.gov,"Digitized federal records, photos, maps and film",Open,documents.html,records-request-tracker.html
+"Government, legal and declassified records",Founders Online,https://founders.archives.gov,"Papers of Washington, Franklin, Adams, Jefferson, Hamilton and Madison",Open,,documents.html records-request-tracker.html
+"Government, legal and declassified records",American Presidency Project,https://www.presidency.ucsb.edu,"US presidential speeches, orders, debates and party platforms",Open,,documents.html records-request-tracker.html
+"Government, legal and declassified records",GovInfo,https://www.govinfo.gov,"Federal Register, Congressional Record, US Code and other official publications",Open,documents.html,records-request-tracker.html
+"Government, legal and declassified records",Congress.gov,https://www.congress.gov,"US bills, laws, votes and committee reports",Open,news.html,documents.html
+"Government, legal and declassified records",CourtListener,https://www.courtlistener.com,"Millions of US court opinions, plus PACER filings from its RECAP archive",Open,business.html person.html,
+"Government, legal and declassified records",Caselaw Access Project,https://case.law,"Harvard's scan of all published US case law through 2020, as bulk data",Open,,court-records-search.html
+"Government, legal and declassified records",FBI Vault,https://vault.fbi.gov,FBI files released under the Freedom of Information Act,Open,,records-request-tracker.html surveillance-tech-foia-records-requests-2026.html
+"Government, legal and declassified records",CIA Reading Room,https://www.cia.gov/readingroom/,Declassified CIA documents,Open,,records-request-tracker.html surveillance-tech-foia-records-requests-2026.html
+"Government, legal and declassified records",National Security Archive,https://nsarchive.gwu.edu,"Declassified US documents on foreign policy and intelligence, with analysis",Open,,records-request-tracker.html
+"Government, legal and declassified records",The Black Vault,https://www.theblackvault.com/documentarchive/,Millions of pages of US government documents obtained through FOIA requests,Open,,records-request-tracker.html surveillance-tech-foia-records-requests-2026.html
+"Government, legal and declassified records",MuckRock,https://www.muckrock.com,Public FOIA requests and the documents agencies sent back,Open,news.html surveillance-tech-foia-records-requests-2026.html,
+"Government, legal and declassified records",Wilson Center Digital Archive,https://digitalarchive.wilsoncenter.org,"Declassified documents from archives worldwide, many translated into English",Open,,documents.html records-request-tracker.html
+"Government, legal and declassified records",Avalon Project,https://avalon.law.yale.edu,"Key documents in law, history and diplomacy",Open,,documents.html records-request-tracker.html
+"Government, legal and declassified records",UN Digital Library,https://digitallibrary.un.org,"UN resolutions, reports, speeches and voting records",Open,,documents.html records-request-tracker.html
+"Government, legal and declassified records",EUR-Lex,https://eur-lex.europa.eu,European Union law and case law,Open,european-public-records-by-country-2026.html,documents.html
+"Government, legal and declassified records",WorldLII,https://www.worldlii.org,Free legislation and case law from dozens of countries,Open,,documents.html records-request-tracker.html
+"Government, legal and declassified records",UK National Archives Discovery,https://discovery.nationalarchives.gov.uk,Catalog of UK government records. Some are free to download,Mixed,,documents.html records-request-tracker.html
+"Government, legal and declassified records",Hansard,https://hansard.parliament.uk,UK parliamentary debates since 1803,Open,,documents.html records-request-tracker.html
+"Government, legal and declassified records",legislation.gov.uk,https://www.legislation.gov.uk,"UK laws, past and current",Open,,documents.html records-request-tracker.html
+"Government, legal and declassified records",Old Bailey Online,https://www.oldbaileyonline.org,"Nearly 200,000 London criminal trials, 1674–1913",Open,,court-records-search.html
+"Government, legal and declassified records",Library and Archives Canada,https://recherche-collection-search.bac-lac.gc.ca,"Canadian government records, photos and archives",Open,,documents.html records-request-tracker.html
+"Government, legal and declassified records",National Archives of Australia,https://recordsearch.naa.gov.au,"Australian government records, including many digitized files",Open,,documents.html records-request-tracker.html
+"Government, legal and declassified records",Archives New Zealand,https://collections.archives.govt.nz,New Zealand government records,Open,,documents.html records-request-tracker.html
+"Government, legal and declassified records",USHMM Collections,https://collections.ushmm.org,"Holocaust documents, photos, film and oral histories",Open,vital.html,documents.html
+"Government, legal and declassified records",Archivportal-D,https://www.archivportal-d.de,German archives searched together,Open,,documents.html records-request-tracker.html
+"Government, legal and declassified records",Salle des inventaires virtuelle,https://www.siv.archives-nationales.culture.gouv.fr,French National Archives' catalog and digitized records,Open,,documents.html records-request-tracker.html
+"Government, legal and declassified records",Abhilekh Patal,https://www.abhilekh-patal.in,National Archives of India's digitized records,Open,,documents.html records-request-tracker.html
+"Film, TV and video",Internet Archive Moving Image Archive,https://archive.org/details/movies,"Public-domain features, cartoons, newsreels, trailers and home movies",Open,,video.html video-reverse-search.html
+"Film, TV and video",Prelinger Archives,https://archive.org/details/prelinger,"Ads, educational, industrial and amateur films, roughly 1900s–1980s",Open,,video.html video-reverse-search.html
+"Film, TV and video",Internet Archive TV News Archive,https://archive.org/details/tv,"US TV news since 2009, searchable by what was said on air",Open,news.html,fact-check-search.html
+"Film, TV and video",C-SPAN Video Library,https://www.c-span.org,"Every C-SPAN program since 1987: Congress, hearings, speeches, campaigns C-SPAN (read Nov. 27, 2026)",Open,news.html,video.html
+"Film, TV and video",American Archive of Public Broadcasting,https://americanarchive.org,Historic US public TV and radio programs. Some are on-site only,Mixed,news.html,video.html
+"Film, TV and video",National Screening Room,https://www.loc.gov/collections/national-screening-room/,"Library of Congress films, from early cinema to mid-century",Open,,video.html video-reverse-search.html
+"Film, TV and video",British Pathé,https://www.britishpathe.com,"Newsreels and documentary footage, 1896–1978, free to watch online",Open,,video-reverse-search.html
+"Film, TV and video",National Film Board of Canada,https://www.nfb.ca,Thousands of Canadian documentaries and animated films,Open,,video.html video-reverse-search.html
+"Film, TV and video",BFI Player free collection,https://player.bfi.org.uk/free,Archive films from the British Film Institute. Some are UK-only,Mixed,,video.html video-reverse-search.html
+"Film, TV and video",INA,https://www.ina.fr,"French TV and radio archive, with many free clips",Mixed,,video.html video-reverse-search.html
+"Film, TV and video",Media Burn,https://mediaburn.org,Independent and community video from the 1970s on,Open,,video.html video-reverse-search.html
+"Film, TV and video",The Interviews,https://interviews.televisionacademy.com,Long-form interviews with people who made American television,Open,,video.html video-reverse-search.html
+"Film, TV and video",European Film Gateway,https://www.europeanfilmgateway.eu,"Films, photos and papers from European film archives",Open,,video.html video-reverse-search.html
+"Film, TV and video",East Anglian Film Archive,https://www.eafa.org.uk,"Films of eastern England, from the 1890s on",Open,,video.html video-reverse-search.html
+"Film, TV and video",Yorkshire & North East Film Archive,https://www.yfanefa.com,Amateur and professional films of northern England,Open,,video.html video-reverse-search.html
+"Film, TV and video",Japanese Animated Film Classics,https://animation.filmarchives.jp,Early Japanese animation from the National Film Archive of Japan,Open,,video.html video-reverse-search.html
+"Film, TV and video",AP Archive,https://www.youtube.com/@APArchive,Associated Press news footage on YouTube,Open,,video-reverse-search.html video.html
+"Film, TV and video",BBC Programme Index,https://genome.ch.bbc.co.uk,Radio Times listings of BBC TV and radio programs from 1923,Open,,video.html video-reverse-search.html
+"Music, audio and speech",LibriVox,https://librivox.org,Volunteer-read audiobooks of public-domain books,Open,,
+"Music, audio and speech",IMSLP,https://imslp.org,"The largest free library of public-domain sheet music, plus some recordings",Open,,
+"Music, audio and speech",Mutopia Project,https://www.mutopiaproject.org,Freshly typeset public-domain sheet music,Open,,
+"Music, audio and speech",Musopen,https://musopen.org,Public-domain classical recordings and scores,Free account,,
+"Music, audio and speech",Free Music Archive,https://freemusicarchive.org,Creative Commons music from independent artists,Open,,
+"Music, audio and speech",Live Music Archive,https://archive.org/details/etree,Concert recordings from bands that allow taping,Open,,
+"Music, audio and speech",Old Time Radio,https://archive.org/details/oldtimeradio,"Radio dramas, comedies and serials on the Internet Archive",Open,,
+"Music, audio and speech",National Jukebox,https://www.loc.gov/collections/national-jukebox/,Library of Congress collection of early 1900s records,Open,,
+"Music, audio and speech",UCSB Cylinder Audio Archive,https://cylinders.library.ucsb.edu,"Wax-cylinder recordings, 1890s–1920s",Open,,
+"Music, audio and speech",Lomax Digital Archive,https://archive.culturalequity.org,Alan Lomax's field recordings of folk music worldwide,Open,,
+"Music, audio and speech",PennSound,https://writing.upenn.edu/pennsound/,Poets reading their own work,Open,,
+"Music, audio and speech",StoryCorps Archive,https://archive.storycorps.org,Recorded conversations and oral histories,Open,,
+"Music, audio and speech",BBC Sound Effects,https://sound-effects.bbcrewind.co.uk,"Over 33,000 BBC sound effects going back to the 1920s. Non-commercial use only",Open,,
+"Music, audio and speech",Freesound,https://freesound.org,"Creative Commons sound effects, field recordings and samples",Free account,video.html,
+"Music, audio and speech",Discography of American Historical Recordings,https://adp.library.ucsb.edu,"Catalog of early US records, many with audio to stream",Open,,
+"Music, audio and speech",Global Jukebox,https://theglobaljukebox.org,"Alan Lomax's world music recordings, mapped by culture",Open,,
+"Music, audio and speech",Citizen DJ,https://citizen-dj.labs.loc.gov,Library of Congress public-domain audio packaged as free samples,Open,,
+"Music, audio and speech",Levy Sheet Music Collection,https://levysheetmusic.mse.jhu.edu,Johns Hopkins collection of American popular sheet music,Open,,
+"Images, art and museum collections",Wikimedia Commons,https://commons.wikimedia.org,"Freely licensed photos, illustrations, maps, audio and video",Open,documents.html photo-location-finder.html,
+"Images, art and museum collections",Openverse,https://openverse.org,Search engine for Creative Commons and public-domain images and audio,Open,documents.html engines.html,
+"Images, art and museum collections",Arkivism,https://arkivism.com,Search engine for 4 million+ public-domain images and videos from about 250 museums and archives; describe what you picture,Open,,image.html image-verification.html
+"Images, art and museum collections",Flickr Commons,https://www.flickr.com/commons,Photos from libraries and archives with no known copyright restrictions,Open,documents.html,image.html
+"Images, art and museum collections",Google Arts & Culture,https://artsandculture.google.com,High-resolution views of artworks and exhibits from thousands of museums,Open,,image.html image-verification.html
+"Images, art and museum collections",Smithsonian Open Access,https://www.si.edu/openaccess,Millions of images and 3D models from Smithsonian museums,Open,documents.html,image.html
+"Images, art and museum collections",The Met Collection,https://www.metmuseum.org/art/collection,Metropolitan Museum of Art. Filter to Open Access for free downloads,Open,,image.html image-verification.html
+"Images, art and museum collections",Rijksmuseum,https://www.rijksmuseum.nl/en/collection,"Dutch Golden Age art and more, free to download",Open,,image.html image-verification.html
+"Images, art and museum collections",Art Institute of Chicago,https://www.artic.edu/collection,Public-domain artworks as free downloads,Open,,image.html image-verification.html
+"Images, art and museum collections",National Gallery of Art,https://www.nga.gov/collection,Open-access images of public-domain works,Open,,image.html image-verification.html
+"Images, art and museum collections",Cleveland Museum of Art,https://www.clevelandart.org/art/collection/search,Open-access images and data,Open,,image.html image-verification.html
+"Images, art and museum collections",Getty Museum Collection,https://www.getty.edu/art/collection,Getty's open-content images,Open,,image.html image-verification.html
+"Images, art and museum collections",Yale Center for British Art,https://britishart.yale.edu/collections,"British art, free public-domain images",Open,,image.html image-verification.html
+"Images, art and museum collections",Paris Musées,https://www.parismuseescollections.paris.fr,Collections of 14 Paris city museums,Open,,image.html image-verification.html
+"Images, art and museum collections",SMK Open,https://open.smk.dk,National Gallery of Denmark,Open,,image.html image-verification.html
+"Images, art and museum collections",Louvre Collections,https://collections.louvre.fr,The Louvre's full collection database,Open,,image.html image-verification.html
+"Images, art and museum collections",British Museum,https://www.britishmuseum.org/collection,"Millions of objects, many images free for non-commercial use",Open,,image.html image-verification.html
+"Images, art and museum collections",Imperial War Museums,https://www.iwm.org.uk/collections,"War photos, film, posters and sound recordings",Open,,image.html image-verification.html
+"Images, art and museum collections",NYPL Digital Collections,https://digitalcollections.nypl.org,"New York Public Library's photos, prints, maps and manuscripts",Open,,image.html image-verification.html
+"Images, art and museum collections",Library of Congress Prints & Photographs,https://www.loc.gov/pictures/,"US historical photos, posters and prints",Open,,image.html image-verification.html
+"Images, art and museum collections",Calisphere,https://calisphere.org,Photos and documents from California libraries and museums,Open,,image.html image-verification.html
+"Images, art and museum collections",Public Domain Review,https://publicdomainreview.org,Curated essays and image collections from the public domain,Open,,image.html image-verification.html
+"Images, art and museum collections",Old Book Illustrations,https://www.oldbookillustrations.com,Illustrations scanned from old books,Open,,image.html image-verification.html
+"Images, art and museum collections",Harvard Art Museums,https://harvardartmuseums.org/collections,"Harvard's art collections, with many images to view and download",Open,,image.html image-verification.html
+"Images, art and museum collections",LACMA Collections,https://collections.lacma.org,"Los Angeles County Museum of Art, with free public-domain images",Open,,image.html image-verification.html
+"Images, art and museum collections",George Eastman Museum,https://collections.eastman.org,Photography and cameras from the medium's earliest days,Open,,image.html image-verification.html
+"Images, art and museum collections",HABS/HAER/HALS,https://www.loc.gov/pictures/collection/hh/,"Drawings and photos of historic US buildings, engineering works and landscapes",Open,,image.html image-verification.html
+"Images, art and museum collections",ETH Library Image Archive,https://ba.e-pics.ethz.ch,"Swiss historical photos, many free to reuse",Open,,image.html image-verification.html
+"Images, art and museum collections",Te Papa Collections,https://collections.tepapa.govt.nz,"Museum of New Zealand: art, history and natural history",Open,,image.html image-verification.html
+"Images, art and museum collections",Auckland Museum Collections,https://www.aucklandmuseum.com/collection,"Photos, objects and records from Auckland War Memorial Museum",Open,,image.html image-verification.html
+"Images, art and museum collections",Museums Victoria Collections,https://collections.museumsvictoria.com.au,Australian social and natural history,Open,,image.html image-verification.html
+Maps,Old Maps Online,https://www.oldmapsonline.org,Search engine for historical maps held by libraries worldwide,Open,geo.html,who-lived-at-this-address-2026.html
+Maps,David Rumsey Map Collection,https://www.davidrumsey.com,"Huge private collection of historical maps and atlases, free to view and download",Open,documents.html,geo.html
+Maps,Library of Congress Maps,https://www.loc.gov/maps/,"Historical maps, including Sanborn fire-insurance maps of US towns",Open,,who-lived-at-this-address-2026.html geo.html
+Maps,USGS TopoView,https://ngmdb.usgs.gov/topoview/,Every USGS topographic map back to the 1880s,Open,,geo.html
+Maps,National Library of Scotland Maps,https://maps.nls.uk,Ordnance Survey and other historical maps of Britain and beyond,Open,,geo.html who-lived-at-this-address-2026.html
+Maps,NYPL Map Warper,https://maps.nypl.org/warper/,Historical maps lined up with modern ones,Open,,geo.html who-lived-at-this-address-2026.html
+Maps,Leventhal Map & Education Center,https://collections.leventhalmap.org,Boston Public Library's maps and atlases,Open,,geo.html who-lived-at-this-address-2026.html
+Maps,Osher Map Library,https://oshermaps.org,University of Southern Maine's historical maps,Open,,geo.html who-lived-at-this-address-2026.html
+Maps,Perry-Castañeda Library Map Collection,https://maps.lib.utexas.edu,"University of Texas's world, country and city maps",Open,geo.html,who-lived-at-this-address-2026.html
+Maps,Barry Lawrence Ruderman Map Collection,https://exhibits.stanford.edu/ruderman,Stanford's collection of historical maps,Open,,geo.html who-lived-at-this-address-2026.html
+Maps,Mapire,https://mapire.eu,Historical maps of Europe laid over modern ones,Open,,geo.html who-lived-at-this-address-2026.html
+"Software, games and computing history",Internet Archive Software Library,https://archive.org/details/software,"Old software and games, many playable in the browser",Open,,
+"Software, games and computing history",VGHF Library,https://library.gamehistory.org,"Video Game History Foundation: game magazines, press kits, developer documents and art. Open since January 2025 VGHF (read Nov. 27, 2026)",Open,,
+"Software, games and computing history",Software Heritage,https://archive.softwareheritage.org,Archive of publicly available source code,Open,,github-repo-audit.html
+"Software, games and computing history",Bitsavers,http://www.bitsavers.org,Scanned manuals and software for vintage computers,Open,,
+"Software, games and computing history",textfiles.com,http://www.textfiles.com,Text files from the bulletin-board era,Open,,
+"Software, games and computing history",Computer Magazine Archive,https://archive.org/details/computermagazines,Internet Archive scans of computer and gaming magazines,Open,,
+"Software, games and computing history",Computer History Museum,https://www.computerhistory.org/collections/,"Documents, photos, software and oral histories",Open,,
+"Software, games and computing history",Interactive Fiction Archive,https://www.ifarchive.org,Text adventures and interactive fiction,Open,,
+"Software, games and computing history",MobyGames,https://www.mobygames.com,"Database of video games with credits, covers and screenshots",Open,,
+"Software, games and computing history",GDC Vault free talks,https://gdcvault.com/free,"Free recordings of Game Developers Conference talks, including classic postmortems",Open,,
+Genealogy and family history,FamilySearch,https://www.familysearch.org,Billions of records and family trees from around the world,Free account,vital.html who-lived-at-this-address-2026.html,
+Genealogy and family history,Find a Grave,https://www.findagrave.com,Grave records and headstone photos,Open,vital.html person.html,
+Genealogy and family history,BillionGraves,https://billiongraves.com,GPS-tagged headstone photos and transcriptions,Mixed,vital.html,obituary-search.html
+Genealogy and family history,1950 US Census,https://1950census.archives.gov,"Full 1950 census, searchable by name",Open,vital.html who-lived-at-this-address-2026.html,
+Genealogy and family history,Ellis Island Passenger Search,https://heritage.statueofliberty.org,Passenger lists for ships arriving in New York,Free account,vital.html,obituary-search.html
+Genealogy and family history,USGenWeb Project,https://usgenweb.org,"Volunteer-run US genealogy sites by state and county. Its Archives and Tombstone projects have been offline since mid-2026; the project says the data is backed up USGenWeb (read Nov. 27, 2026)",Mixed,,vital.html obituary-search.html
+Genealogy and family history,FreeBMD,https://www.freebmd.org.uk,"England and Wales birth, marriage and death index from 1837",Open,vital.html,obituary-search.html
+Genealogy and family history,FreeCEN,https://www.freecen.org.uk,UK census transcriptions,Open,vital.html,obituary-search.html
+Genealogy and family history,FreeREG,https://www.freereg.org.uk,UK parish register transcriptions,Open,vital.html,obituary-search.html
+Genealogy and family history,Irish Genealogy,https://civilrecords.irishgenealogy.ie,"Irish civil birth, marriage and death records",Open,,vital.html obituary-search.html
+Genealogy and family history,Census of Ireland,https://nationalarchives.ie/collections/search-the-census/,1901 and 1911 Irish censuses,Open,vital.html,obituary-search.html
+Genealogy and family history,Commonwealth War Graves Commission,https://www.cwgc.org,Records of Commonwealth war dead from both world wars,Open,vital.html,obituary-search.html
+Genealogy and family history,Arolsen Archives,https://collections.arolsen-archives.org,Records on victims of Nazi persecution,Open,vital.html,obituary-search.html
+Genealogy and family history,JewishGen,https://www.jewishgen.org,Jewish genealogy databases,Free account,vital.html,obituary-search.html
+Genealogy and family history,Digitalarkivet,https://www.digitalarkivet.no,"Norwegian censuses, church books and emigration records",Open,vital.html,obituary-search.html
+Genealogy and family history,Riksarkivet,https://sok.riksarkivet.se,"Swedish National Archives, including church records",Open,vital.html,obituary-search.html
+Genealogy and family history,Matricula,https://data.matricula-online.eu,"Scanned church registers from Germany, Austria, Poland and other countries",Open,vital.html,obituary-search.html
+Genealogy and family history,Geneteka,https://geneteka.genealodzy.pl,Indexes of Polish parish and civil records,Open,vital.html,obituary-search.html
+Genealogy and family history,Ryerson Index,https://ryersonindex.org,Index of death notices from Australian newspapers,Open,vital.html,obituary-search.html
+"Science, space, nature and data",NASA Image and Video Library,https://images.nasa.gov,"NASA photos, video and audio",Open,,data-wrangler.html
+"Science, space, nature and data",NASA Technical Reports Server,https://ntrs.nasa.gov,NASA research reports back to the 1910s,Open,,data-wrangler.html
+"Science, space, nature and data",MAST,https://archive.stsci.edu,"Hubble, Webb and other space-telescope data",Open,,data-wrangler.html
+"Science, space, nature and data",Planetary Data System,https://pds.nasa.gov,Data from NASA planetary missions,Open,,data-wrangler.html
+"Science, space, nature and data",Biodiversity Heritage Library,https://www.biodiversitylibrary.org,"Natural-history books and journals, with beautiful scientific illustrations",Open,,data-wrangler.html
+"Science, space, nature and data",GBIF,https://www.gbif.org,Billions of records of where species have been found,Open,photo-location-finder.html,
+"Science, space, nature and data",xeno-canto,https://xeno-canto.org,Bird and wildlife sound recordings,Open,birdsong-ambient-sound-geolocation-2026.html,
+"Science, space, nature and data",Macaulay Library,https://www.macaulaylibrary.org,"Cornell's wildlife photos, sounds and video",Open,,birdsong-ambient-sound-geolocation-2026.html
+"Science, space, nature and data",NOAA NCEI,https://www.ncei.noaa.gov,"US weather, climate and ocean records",Open,,weather-chronolocation.html
+"Science, space, nature and data",USGS EarthExplorer,https://earthexplorer.usgs.gov,"Satellite and aerial imagery, including Landsat back to 1972",Free account,address.html,satellite-image-verification-guide-2026.html
+"Science, space, nature and data",Copernicus Browser,https://browser.dataspace.copernicus.eu,European Sentinel satellite imagery,Free account,geo.html satellite-image-verification-guide-2026.html,
+"Science, space, nature and data",Data.gov,https://catalog.data.gov,US government datasets,Open,,data-wrangler.html
+"Science, space, nature and data",Data Rescue Project,https://www.datarescueproject.org,Tracker of US government datasets that volunteers have saved,Open,,data-wrangler.html
+"Science, space, nature and data",DataLumos,https://www.datalumos.org,ICPSR's archive of rescued government data,Open,,data-wrangler.html
+"Science, space, nature and data",Our World in Data,https://ourworldindata.org,"Charts and data on health, economics, energy and more",Open,,data-wrangler.html
+"Science, space, nature and data",World Bank Open Data,https://data.worldbank.org,Development indicators for every country,Open,,data-wrangler.html
+"Science, space, nature and data",NLM Digital Collections,https://collections.nlm.nih.gov,"US National Library of Medicine's historical books, films and images",Open,,data-wrangler.html
+"Science, space, nature and data",Medical Heritage Library,https://www.medicalheritage.org,Digitized history-of-medicine books and journals,Open,,data-wrangler.html
+"Science, space, nature and data",iNaturalist,https://www.inaturalist.org,Community wildlife observations with photos and locations,Open,,photo-location-finder.html
+"Science, space, nature and data",FRED,https://fred.stlouisfed.org,Federal Reserve Bank of St. Louis economic data series,Open,,data-wrangler.html
+"Science, space, nature and data",Harvard Dataverse,https://dataverse.harvard.edu,Research datasets from every discipline,Open,,data-wrangler.html
+"Religion, philosophy and classical texts",Sefaria,https://www.sefaria.org,"Torah, Talmud, commentaries and other Jewish texts, linked and translated",Open,,
+"Religion, philosophy and classical texts",Christian Classics Ethereal Library,https://www.ccel.org,"Public-domain Christian writings, from the early Church to the 1900s",Open,,
+"Religion, philosophy and classical texts",New Advent,https://www.newadvent.org,Church Fathers in translation and the 1913 Catholic Encyclopedia,Open,,
+"Religion, philosophy and classical texts",Early Christian Writings,https://www.earlychristianwritings.com,"Early Christian texts, including non-canonical gospels",Open,,
+"Religion, philosophy and classical texts",Quran.com,https://quran.com,"The Qur'an with many translations, commentaries and recitations",Open,,
+"Religion, philosophy and classical texts",Al-Maktaba al-Shamela,https://shamela.ws,Very large library of classical Arabic and Islamic texts,Open,,
+"Religion, philosophy and classical texts",SuttaCentral,https://suttacentral.net,"Early Buddhist texts in Pali and other languages, with translations",Open,,
+"Religion, philosophy and classical texts",84000,https://84000.co,English translations of the Tibetan Buddhist canon,Open,,
+"Religion, philosophy and classical texts",BDRC Library,https://library.bdrc.io,Scans of Tibetan and other Buddhist texts,Open,,
+"Religion, philosophy and classical texts",CBETA Online,https://cbetaonline.dila.edu.tw,"The Chinese Buddhist canon, searchable",Open,,
+"Religion, philosophy and classical texts",GRETIL,https://gretil.sub.uni-goettingen.de/,Sanskrit and other Indian-language e-texts,Open,,
+"Religion, philosophy and classical texts",Scaife Viewer,https://scaife.perseus.org,"Greek and Latin texts with translations, from the Perseus team",Open,,
+"Religion, philosophy and classical texts",The Latin Library,https://www.thelatinlibrary.com,Latin texts from antiquity to the early modern period,Open,,
+"Religion, philosophy and classical texts",Corpus Corporum,https://mlat.uzh.ch,Large searchable collection of medieval and later Latin,Open,,
+"Religion, philosophy and classical texts",Early Modern Texts,https://www.earlymoderntexts.com,"Descartes, Hume, Kant and others in readable modern English versions",Open,,
+"Asia, the Middle East, Africa and Latin America",Endangered Archives Programme,https://eap.bl.uk,"Digitized at-risk archives from Africa, Asia, Latin America and beyond",Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",International Dunhuang Programme,https://idp.bl.uk,"Manuscripts, paintings and artefacts from the Silk Roads",Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",Qatar Digital Library,https://www.qdl.qa,"Gulf and Middle East history, plus Arabic science manuscripts, in English and Arabic",Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",Digital Library of the Middle East,https://dlme.clir.org,One search across Middle Eastern and North African cultural collections,Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",Arabic Collections Online,https://dlib.nyu.edu/aco/,Arabic-language books from university libraries,Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",HMML Reading Room,https://www.vhmml.org/readingRoom/,"Manuscripts from the Middle East, Africa, South Asia and Europe, including Timbuktu",Free account,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",National Library of Israel,https://www.nli.org.il,"Manuscripts, maps, photos and the Historical Jewish Press",Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",South Asia Open Archives,https://saoa.crl.edu,"Over a million pages of South Asian newspapers, reports and books on JSTOR JSTOR Daily (read Nov. 27, 2026)",Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",Digital Library of India,https://archive.org/details/digitallibraryindia,"Indian books scanned by the Digital Library of India project, hosted on the Internet Archive",Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",Digital Himalaya,https://www.digitalhimalaya.com,"Films, photos and texts from the Himalayan region",Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",Japan Search,https://jpsearch.go.jp,"One search across Japanese libraries, archives and museums",Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",Naver News Library,https://newslibrary.naver.com,"Korean newspapers, 1920–1999",Open,news.html,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",Korean History Database,https://db.history.go.kr,Korean historical records and texts,Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",South African History Online,https://www.sahistory.org.za,"South African history articles, documents and archives",Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",Hemeroteca Digital Brasileira,https://bndigital.bn.gov.br/hemeroteca-digital/,Brazilian newspapers and magazines from the National Library of Brazil,Open,news.html,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",Brasiliana Mindlin,https://digital.bbm.usp.br,Rare Brazilian books and documents,Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",Biblioteca Virtual Miguel de Cervantes,https://www.cervantesvirtual.com,Spanish and Latin American literature and history,Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",Memoria Chilena,https://www.memoriachilena.gob.cl,Chilean history and culture,Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",Trapalanda,https://trapalanda.bn.gov.ar,Argentina's National Library digital collections,Open,,world-public-records-by-country-2026.html
+"Asia, the Middle East, Africa and Latin America",PARES,https://pares.cultura.gob.es,"Spanish state archives, including the Archive of the Indies on colonial Latin America",Open,,world-public-records-by-country-2026.html
+"Social movements, community and identity archives",Civil Rights Digital Library,https://crdl.usg.edu,"Photos, records and film from the US civil rights movement",Open,,
+"Social movements, community and identity archives",Documenting the American South,https://docsouth.unc.edu,"Slave narratives, Southern literature and oral histories",Open,,
+"Social movements, community and identity archives",Colored Conventions Project,https://coloredconventions.org,Records of 19th-century Black political conventions,Open,,
+"Social movements, community and identity archives",Slave Voyages,https://www.slavevoyages.org,Records of transatlantic and intra-American slave voyages,Open,,
+"Social movements, community and identity archives",Enslaved.org,https://enslaved.org,Linked records of enslaved people and their descendants,Open,,
+"Social movements, community and identity archives",Freedom on the Move,https://freedomonthemove.org,Newspaper ads placed for people who escaped slavery,Open,,news.html
+"Social movements, community and identity archives",Slave Societies Digital Archive,https://www.slavesocieties.info,"Over 700,000 images of church and civil records on Africans in the Americas Slave Societies Digital Archive (read Nov. 27, 2026)",Open,,
+"Social movements, community and identity archives",Densho Digital Repository,https://ddr.densho.org,"Photos, documents and oral histories of Japanese American incarceration",Open,,
+"Social movements, community and identity archives",South Asian American Digital Archive,https://www.saada.org,Records of South Asian communities in the US,Open,,
+"Social movements, community and identity archives",Indigenous Digital Archive,https://indigenousdigitalarchive.org,Government records about Native American boarding schools and communities,Open,,
+"Social movements, community and identity archives",Independent Voices,https://www.jstor.org/site/reveal-digital/independent-voices/,"Alternative and underground press of the 1960s–80s, on JSTOR",Open,,
+"Social movements, community and identity archives",Freedom Archives,https://freedomarchives.org,Audio and documents from progressive and liberation movements,Open,,
+"Social movements, community and identity archives",Digital Transgender Archive,https://www.digitaltransgenderarchive.net,Trans history materials from many institutions,Open,,
+"Social movements, community and identity archives",Yad Vashem Collections,https://collections.yadvashem.org,"Holocaust documents, photos, testimonies and victims' names",Open,vital.html,
+"Social movements, community and identity archives",USC Shoah Foundation Visual History Archive,https://vha.usc.edu,Video testimonies of genocide survivors. Some are viewable online,Mixed,,
+"Social movements, community and identity archives",Veterans History Project,https://www.loc.gov/programs/veterans-history-project/,Library of Congress oral histories of US war veterans. Some are online,Mixed,,
+"Design, fashion and advertising",V&A Collections,https://collections.vam.ac.uk,"Victoria and Albert Museum: fashion, textiles, furniture, posters and design",Open,,
+"Design, fashion and advertising",Cooper Hewitt Collection,https://www.si.edu/collections/cooper-hewitt,"Smithsonian design museum: product, graphic and textile design",Open,,
+"Design, fashion and advertising",Kyoto Costume Institute Digital Archives,https://www.kci.or.jp/en/archives/digital_archives/,Western fashion from the 1700s to today,Open,,
+"Design, fashion and advertising",The Museum at FIT,https://fashionmuseum.fitnyc.edu,Fashion Institute of Technology's clothing and textile collection,Open,,
+"Design, fashion and advertising",Europeana Fashion,https://www.europeana.eu/en/themes/fashion,"Fashion photos, sketches and garments from European collections",Open,,
+"Design, fashion and advertising",Ad\*Access,https://repository.duke.edu/dc/adaccess,"US and Canadian print ads, 1911–1955",Open,,
+"Design, fashion and advertising",Emergence of Advertising in America,https://repository.duke.edu/dc/eaa,"Early US ads, trade cards and almanacs, 1850–1920",Open,,
+"Design, fashion and advertising",AdViews,https://repository.duke.edu/dc/adviews,Thousands of TV commercials from the 1950s–1980s,Open,,
+"Design, fashion and advertising",Archives of American Art,https://www.aaa.si.edu,"Smithsonian collection of artists' papers, letters and oral histories",Open,,
+"Design, fashion and advertising",Letterform Archive Online,https://oa.letterformarchive.org,"Type specimens, lettering and graphic design",Free account,,
+"Design, fashion and advertising",AIGA Design Archives,https://designarchives.aiga.org,Award-winning graphic design from the last century,Open,,
+"Fan works, zines, comics and early internet culture",Archive of Our Own,https://archiveofourown.org,"Millions of fan works, run by the nonprofit Organization for Transformative Works",Open,,username.html
+"Fan works, zines, comics and early internet culture",Fanlore,https://fanlore.org,"Wiki history of fandoms, fanzines and fan communities",Open,,username.html
+"Fan works, zines, comics and early internet culture",Fanac.org,https://fanac.org,Science-fiction fanzines and convention history,Open,,
+"Fan works, zines, comics and early internet culture",Queer Zine Archive Project,https://www.qzap.org,Scanned queer and feminist zines,Open,,
+"Fan works, zines, comics and early internet culture",Grand Comics Database,https://www.comics.org,"Detailed index of comics, with covers and credits",Open,,
+"Fan works, zines, comics and early internet culture",ISFDB,https://www.isfdb.org,"Database of science fiction and fantasy books, stories and magazines",Open,,
+"Fan works, zines, comics and early internet culture",Usenet Historical Collection,https://archive.org/details/usenethistorical,Old Usenet newsgroup archives on the Internet Archive,Open,,
+"Fan works, zines, comics and early internet culture",Geocities Gallery,https://geocities.restorativland.org,Browsable rescued GeoCities home pages,Open,,
+"Patents, business and company records",Google Patents,https://patents.google.com,"Full-text patents from the US, Europe, China, Japan and more",Open,business.html,
+"Patents, business and company records",Espacenet,https://worldwide.espacenet.com,European Patent Office's worldwide patent database,Open,business.html,company-records-search.html
+"Patents, business and company records",USPTO Patent Public Search,https://ppubs.uspto.gov/pubwebapp/,Official full-text US patents and applications,Open,business.html,company-records-search.html
+"Patents, business and company records",WIPO Patentscope,https://patentscope.wipo.int,International patent applications,Open,business.html,company-records-search.html
+"Patents, business and company records",The Lens,https://www.lens.org,Patents linked to the scholarly papers they cite,Open,,business.html company-records-search.html
+"Patents, business and company records",USPTO Trademark Search,https://tmsearch.uspto.gov,US trademark records,Open,business.html,company-records-search.html
+"Patents, business and company records",SEC EDGAR,https://www.sec.gov/edgar/search/,"US public company filings since the 1990s: annual reports, insider trades, mergers",Open,business.html public-records-search.html,
+"Patents, business and company records",Companies House,https://find-and-update.company-information.service.gov.uk,"UK company records, accounts and officers",Open,business.html person.html,
+"Patents, business and company records",OpenCorporates,https://opencorporates.com,Company records from over 100 jurisdictions,Open,business.html person.html,
+"Patents, business and company records",AnnualReports.com,https://www.annualreports.com,Current and past company annual reports,Open,,business.html company-records-search.html
+"Patents, business and company records",ProPublica Nonprofit Explorer,https://projects.propublica.org/nonprofits/,US nonprofit tax filings (Form 990s),Open,business.html,political-money-search.html
+"Patents, business and company records",FRASER,https://fraser.stlouisfed.org,Federal Reserve's library of economic and banking history documents,Open,,business.html company-records-search.html
+"Patents, business and company records",Hagley Digital Archives,https://digital.hagley.org,"US business and technology history: catalogs, photos and records",Open,,business.html company-records-search.html
+Directories of more archives,List of digital library projects,https://en.wikipedia.org/wiki/List_of_digital_library_projects,Wikipedia's list of digital libraries worldwide,Open,,
+Directories of more archives,Free English newspaper sources,https://en.wikipedia.org/wiki/Wikipedia:Free_English_newspaper_sources,"Wikipedia editors' list of free, searchable newspaper archives",Open,,news.html
+Directories of more archives,List of online newspaper archives,https://en.wikipedia.org/wiki/Wikipedia:List_of_online_newspaper_archives,"Newspaper archives by country, free and paid",Open,,news.html
+Directories of more archives,The Ancestor Hunt,https://theancestorhunt.com,"Links to free historical newspapers by US state, Canada and Europe",Open,vital.html,
+Directories of more archives,Cyndi's List,https://www.cyndislist.com,Hundreds of thousands of genealogy links by topic and place,Open,,vital.html
+Directories of more archives,Open Culture,https://www.openculture.com,"Free films, audiobooks, ebooks and courses gathered in one place",Open,,
+Directories of more archives,ArchiveGrid,https://researchworks.oclc.org/archivegrid/,"Descriptions of collections held in thousands of archives, digitized or not",Open,documents.html,
+Directories of more archives,re3data,https://www.re3data.org,Registry of research data repositories,Open,,
+Directories of more archives,OpenDOAR,https://v2.sherpa.ac.uk/opendoar/,Registry of open-access repositories,Open,,
+Directories of more archives,Awesome Public Datasets,https://github.com/awesomedata/awesome-public-datasets,Community list of free datasets by topic,Open,,
